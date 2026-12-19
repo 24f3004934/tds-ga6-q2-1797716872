@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797716872
+# TDS GA6 Question 2: The chart without a CSV
+
+Automated script to extract revenue data from the live chart and submit to GitHub.
