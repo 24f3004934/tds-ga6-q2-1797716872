@@ -1,0 +1,5 @@
+import requests
+import json
+
+# Script to fetch chart data, parse values, and submit to GitHub API
+print('Running extraction script...')
